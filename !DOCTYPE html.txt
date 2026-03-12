@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>DevOps Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>DevOps Lab Application</h1>
+    <p>Click the button to display message</p>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <p id="output"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
